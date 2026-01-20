@@ -1,0 +1,107 @@
+<?php
+define( 'WP_CACHE', true );
+
+/**
+ * The base configuration for WordPress
+ *
+ * The wp-config.php creation script uses this file during the installation.
+ * You don't have to use the web site, you can copy this file to "wp-config.php"
+ * and fill in the values.
+ *
+ * This file contains the following configurations:
+ *
+ * * Database settings
+ * * Secret keys
+ * * Database table prefix
+ * * Localized language
+ * * ABSPATH
+ *
+ * @link https://wordpress.org/support/article/editing-wp-config-php/
+ *
+ * @package WordPress
+ */
+
+// ** Database settings - You can get this info from your web host ** //
+/** The name of the database for WordPress */
+define( 'DB_NAME', '' );
+
+/** Database username */
+define( 'DB_USER', '' );
+
+/** Database password */
+define( 'DB_PASSWORD', '' );
+
+/** Database hostname */
+define( 'DB_HOST', '' );
+
+/** Database charset to use in creating database tables. */
+define( 'DB_CHARSET', 'utf8' );
+
+/** The database collate type. Don't change this if in doubt. */
+define( 'DB_COLLATE', '' );
+
+/**#@+
+ * Authentication unique keys and salts.
+ *
+ * Change these to different unique phrases! You can generate these using
+ * the {@link https://api.wordpress.org/secret-key/1.1/salt/ WordPress.org secret-key service}.
+ *
+ * You can change these at any point in time to invalidate all existing cookies.
+ * This will force all users to have to log in again.
+ *
+ * @since 2.6.0
+ */
+define( 'AUTH_KEY',          'pDpc(61yjXufKk{>1i)PAh,wh&@mLf5Ue#1wS1<W@.Om]%2, !R=>.Un7 8XGF%M' );
+define( 'SECURE_AUTH_KEY',   ']fR>R %:M hTj6W,nGQL,d!_NdPclGWtMw7p*G/$Ye0;s+)`kL(/KlYw  VmD^WK' );
+define( 'LOGGED_IN_KEY',     'Y4D-bj%iFNy[qNRlQKq4F%%5,D<rL0>mpQ3_,#+Uy=hxCk;O_Ehl:ewI8CECaSp[' );
+define( 'NONCE_KEY',         'nlq?J*1Kj*m<KY3JAcnc#z[3?(- {/4Qv`mGBxP Yl5`B(uf =.{|a=4B%.<)vGF' );
+define( 'AUTH_SALT',         '*rsNp_WSvQ}G_l2aY(~R[Bu;p9UTI+$*k;$6.^Fx68A(^My;)|@xBJV6@)1F#]&W' );
+define( 'SECURE_AUTH_SALT',  'UbKxFm2hTm74;hqhWQsl#lpJpBe%]@Qyz)CVO9x[.nficlZ/bl6!t>@Uv^Ok_a-3' );
+define( 'LOGGED_IN_SALT',    '&M8B@ZLW8PlX#jC}],n*U$r%K>H{:#.v]anm[<[U{=u7%R(a>cvIcD$AhNZ&.TxW' );
+define( 'NONCE_SALT',        'k*G45~:bf-eMkKSjTl_*iQ[zEUdnRsL$},RoA&yOx-)F!#qmEXg>WEY_WVXGsdhm' );
+define( 'WP_CACHE_KEY_SALT', 'vOs 2Tl+Vrh*%dA{yQW@=!T.+Qoj3h/@{3 v~{/X<j{4m}r-p-5^$-C6-><Aif3}' );
+
+
+/**#@-*/
+
+/**
+ * WordPress database table prefix.
+ *
+ * You can have multiple installations in one database if you give each
+ * a unique prefix. Only numbers, letters, and underscores please!
+ */
+$table_prefix = 'wp_';
+
+
+/* Add any custom values between this line and the "stop editing" line. */
+
+
+
+/**
+ * For developers: WordPress debugging mode.
+ *
+ * Change this to true to enable the display of notices during development.
+ * It is strongly recommended that plugin and theme developers use WP_DEBUG
+ * in their development environments.
+ *
+ * For information on other constants that can be used for debugging,
+ * visit the documentation.
+ *
+ * @link https://wordpress.org/support/article/debugging-in-wordpress/
+ */
+if ( ! defined( 'WP_DEBUG' ) ) {
+	define( 'WP_DEBUG', false );
+}
+
+define( 'FS_METHOD', 'direct' );
+define( 'COOKIEHASH', '8fe66cd3aedfdb2f36290fd7c88e3180' );
+define( 'WP_AUTO_UPDATE_CORE', 'minor' );
+/* That's all, stop editing! Happy publishing. */
+
+/** Absolute path to the WordPress directory. */
+if ( ! defined( 'ABSPATH' ) ) {
+	define( 'ABSPATH', __DIR__ . '/' );
+}
+
+/** Sets up WordPress vars and included files. */
+require_once ABSPATH . 'wp-settings.php';
